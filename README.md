@@ -69,7 +69,7 @@ https://github.com/user-attachments/assets/bb22bc1a-43e0-4c35-afc1-908886836c60
 
 https://github.com/user-attachments/assets/bf8552f6-6234-407d-841a-d1098ff4b305
 
-Когда готовая нота была найдена, можно было переносить детали на плату и спаивать их. Это было очень увлекательное и успокаивающее занятие.
+Когда готовая нота была найдена, можно было переносить детали на плату и спаивать их. Это было весьма увлекательное и успокаивающее занятие.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/70ddfe18-c1f6-41cf-9f3a-fd61f34c5486" width="390" alt="">
